@@ -1,0 +1,1 @@
+The Vrinda Store Data Analysis project focuses on analyzing retail sales data to understand customer behavior, sales performance, and business trends. The dataset contains detailed order information such as customer demographics, product categories, sales amount, order status, sales channels, and geographic distribution.
